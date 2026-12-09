@@ -1,6 +1,6 @@
 ---
-title: Percival, a control panel for Celery beat
-description: Change Celery beat schedules from a UI without restarting beat or workers, and stop duplicate runs and stale workers running old code. Self-hosted, open source.
+title: "Percival: Celery beat UI to change schedules without restarts"
+description: Open-source UI for Celery beat. Change periodic task schedules without restarting beat or workers, and stop duplicate runs and stale workers.
 ---
 
 # Percival
