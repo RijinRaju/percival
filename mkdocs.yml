@@ -47,6 +47,8 @@ nav:
       - Running beat: guide/beat.md
       - Moving an existing beat_schedule: guide/import.md
       - Self-hosting the panel: guide/panel.md
+  - How-to:
+      - Change a beat schedule without restarting: how-to/change-celery-beat-schedule-without-restart.md
   - How it compares: compare.md
 
 markdown_extensions:
